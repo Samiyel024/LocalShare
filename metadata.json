@@ -1,0 +1,6 @@
+{
+  "name": "LocalShare",
+  "description": "Fast, private, offline-capable local hotspot and Wi-Fi file, text, and link sharing between nearby devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

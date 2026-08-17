@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">LocalShare</string>
+    <string name="nav_discover">खोजें</string>
+    <string name="nav_send">भेजें</string>
+    <string name="nav_transfers">ट्रांसफर</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <string name="status_online">लोकल नेटवर्क सक्रिय</string>
+    <string name="status_offline">कोई वाई-फाई / हॉटस्पॉट नहीं जुड़ा</string>
+    <string name="status_searching">आस-पास के डिवाइस खोजे जा रहे हैं…</string>
+    <string name="my_device">मेरा डिवाइस</string>
+    <string name="device_ip">IP पता</string>
+    <string name="device_id">डिवाइस आईडी</string>
+    <string name="edit_name">डिवाइस का नाम बदलें</string>
+    <string name="save">सुरक्षित करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="accept">स्वीकार करें</string>
+    <string name="reject">अस्वीकार करें</string>
+    <string name="connect">कनेक्ट करें</string>
+    <string name="paired">पेयर किया हुआ</string>
+    <string name="trusted">विश्वसनीय</string>
+    <string name="trust_device">डिवाइस पर भरोसा करें</string>
+    <string name="manual_connect">सीधा IP से जुड़ें</string>
+    <string name="manual_ip_hint">IP पता दर्ज करें (उदा. 192.168.43.50)</string>
+    <string name="scan_network">लोकल सबनेट स्कैन करें</string>
+    <string name="my_qr_code">मेरा कनेक्ट कोड दिखाएं</string>
+
+    <string name="share_text">टेक्स्ट</string>
+    <string name="share_link">लिंक</string>
+    <string name="share_files">फाइलें</string>
+    <string name="share_photos">तस्वीरें</string>
+    <string name="share_videos">वीडियो</string>
+    <string name="share_docs">दस्तावेज़</string>
+    <string name="paste_clipboard">क्लिपबोर्ड से पेस्ट करें</string>
+    <string name="enter_text_hint">भेजने के लिए टेक्स्ट लिखें या पेस्ट करें…</string>
+    <string name="enter_link_hint">https://example.com…</string>
+    <string name="select_files">फाइलें चुनें</string>
+    <string name="send_now">अभी भेजें</string>
+    <string name="selected_device">प्राप्तकर्ता चुनें</string>
+    <string name="no_devices_found">अभी तक कोई डिवाइस नहीं मिला। सुनिश्चित करें कि दोनों फोन एक ही वाई-फाई या हॉटस्पॉट पर हैं।</string>
+
+    <string name="incoming_request">कनेक्शन अनुरोध</string>
+    <string name="incoming_transfer">इनकमिंग फाइल ट्रांसफर</string>
+    <string name="transfer_progress">ट्रांसफर प्रगति</string>
+    <string name="verifying_checksum">SHA-256 सुरक्षा जांच जारी…</string>
+    <string name="completed">पूरा हुआ</string>
+    <string name="failed">विफल</string>
+    <string name="cancelled">रद्द किया गया</string>
+    <string name="open_file">खोलें</string>
+    <string name="copy_text">कॉपी करें</string>
+    <string name="copied_to_clipboard">क्लिपबोर्ड पर कॉपी हो गया!</string>
+
+    <string name="hotspot_guide_title">ऑफ़लाइन हॉटस्पॉट गाइड</string>
+    <string name="hotspot_guide_step1">1. फोन 1 पर पोर्टेबल हॉटस्पॉट चालू करें (इंटरनेट डेटा की आवश्यकता नहीं)।</string>
+    <string name="hotspot_guide_step2">2. फोन 2 को फोन 1 के वाई-फाई नेटवर्क से कनेक्ट करें।</string>
+    <string name="hotspot_guide_step3">3. दोनों फोन में LocalShare खोलें — वे तुरंत आपस में जुड़ जाएंगे!</string>
+
+    <string name="auto_accept_trusted">विश्वसनीय डिवाइस से फाइलें स्वचालित रूप से स्वीकार करें</string>
+    <string name="language_title">ऐप भाषा</string>
+    <string name="language_en">English</string>
+    <string name="language_hi">हिन्दी (Hindi)</string>
+    <string name="language_gu">ગુજરાતી (Gujarati)</string>
+    <string name="language_hinglish">Hinglish</string>
+</resources>

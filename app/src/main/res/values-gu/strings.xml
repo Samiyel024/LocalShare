@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">LocalShare</string>
+    <string name="nav_discover">શોધો</string>
+    <string name="nav_send">મોકલો</string>
+    <string name="nav_transfers">ટ્રાન્સફર</string>
+    <string name="nav_history">ઇતિહાસ</string>
+    <string name="nav_settings">સેટિંગ્સ</string>
+
+    <string name="status_online">સ્થાનિક નેટવર્ક સક્રિય</string>
+    <string name="status_offline">કોઈ વાઇ-ફાઇ / હોટસ્પોટ જોડાયેલ નથી</string>
+    <string name="status_searching">નજીકના ઉપકરણો શોધી રહ્યાં છીએ…</string>
+    <string name="my_device">મારું ઉપકરણ</string>
+    <string name="device_ip">IP સરનામું</string>
+    <string name="device_id">ઉપકરણ ID</string>
+    <string name="edit_name">ઉપકરણનું નામ બદલો</string>
+    <string name="save">સાચવો</string>
+    <string name="cancel">રદ કરો</string>
+    <string name="accept">સ્વીકારો</string>
+    <string name="reject">અસ્વીકાર</string>
+    <string name="connect">જોડો</string>
+    <string name="paired">પેઅર કરેલ</string>
+    <string name="trusted">વિશ્વસનીય</string>
+    <string name="trust_device">ઉપકરણ પર વિશ્વાસ કરો</string>
+    <string name="manual_connect">સીધા IP થી કનેક્ટ કરો</string>
+    <string name="manual_ip_hint">IP દાખલ કરો (દા.ત. 192.168.43.50)</string>
+    <string name="scan_network">લોકલ સબનેટ સ્કેન કરો</string>
+    <string name="my_qr_code">મારો કનેક્ટ કોડ બતાવો</string>
+
+    <string name="share_text">લખાણ</string>
+    <string name="share_link">લિંક</string>
+    <string name="share_files">ફાઇલો</string>
+    <string name="share_photos">ફોટા</string>
+    <string name="share_videos">વીડિયો</string>
+    <string name="share_docs">દસ્તાવેજો</string>
+    <string name="paste_clipboard">ક્લિપબોર્ડ પેસ્ટ કરો</string>
+    <string name="enter_text_hint">મોકલવા માટે લખાણ લખો અથવા પેસ્ટ કરો…</string>
+    <string name="enter_link_hint">https://example.com…</string>
+    <string name="select_files">ફાઇલો પસંદ કરો</string>
+    <string name="send_now">હમણાં મોકલો</string>
+    <string name="selected_device">મેળવનાર પસંદ કરો</string>
+    <string name="no_devices_found">હજુ સુધી કોઈ ઉપકરણ મળ્યું નથી. ખાતરી કરો કે બંને ફોન એક જ વાઇ-ફાઇ અથવા હોટસ્પોટ પર છે.</string>
+
+    <string name="incoming_request">જોડાણ વિનંતી</string>
+    <string name="incoming_transfer">આવતી ફાઇલ ટ્રાન્સફર</string>
+    <string name="transfer_progress">ટ્રાન્સફર પ્રગતિ</string>
+    <string name="verifying_checksum">SHA-256 સુરક્ષા ચકાસણી ચાલુ છે…</string>
+    <string name="completed">પૂર્ણ થયું</string>
+    <string name="failed">નિષ્ફળ</string>
+    <string name="cancelled">રદ થયેલ</string>
+    <string name="open_file">ખોલો</string>
+    <string name="copy_text">કૉપિ કરો</string>
+    <string name="copied_to_clipboard">ક્લિપબોર્ડ પર કૉપિ કર્યું!</string>
+
+    <string name="hotspot_guide_title">ઑફલાઇન હોટસ્પોટ માર્ગદર્શિકા</string>
+    <string name="hotspot_guide_step1">1. ફોન 1 પર પોર્ટેબલ હોટસ્પોટ ચાલુ કરો (ઇન્ટરનેટ ડેટાની જરૂર નથી).</string>
+    <string name="hotspot_guide_step2">2. ફોન 2 ને ફોન 1 ના વાઇ-ફાઇ નેટવર્ક સાથે જોડો.</string>
+    <string name="hotspot_guide_step3">3. બંને ફોનમાં LocalShare ખોલો — તેઓ તરત જ એકબીજા સાથે જોડાઈ જશે!</string>
+
+    <string name="auto_accept_trusted">વિશ્વસનીય ઉપકરણોમાંથી ફાઇલો આપમેળે સ્વીકારો</string>
+    <string name="language_title">એપ ભાષા</string>
+    <string name="language_en">English</string>
+    <string name="language_hi">हिन्दी (Hindi)</string>
+    <string name="language_gu">ગુજરાતી (Gujarati)</string>
+    <string name="language_hinglish">Hinglish</string>
+</resources>
